@@ -23,6 +23,8 @@ A minimalist digital version of the classic **Dots / Tochki** surround-and-captu
 
 [**▶ Open current web build**](https://stanleyll0yd.github.io/dots/)
 
+[Official game page](https://stanleyll0yd.github.io/en/apps/dots/)
+
 </div>
 
 **Dots** turns squared paper and two colored pens into a clean browser game. Players place dots on grid intersections and build neighboring-dot boundaries around the opponent. Completed captures are outlined and lightly hatched.
